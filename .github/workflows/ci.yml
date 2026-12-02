@@ -24,6 +24,7 @@ jobs:
         with:
           go-version-file: go.mod
       - name: Test
+        shell: bash
         run: go test -race -coverprofile=coverage.txt ./...
       - name: Fuzz (short)
         if: matrix.os == 'ubuntu-latest'
